@@ -139,6 +139,7 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="HomeWork.cpp" />
     <ClCompile Include="Lesson8.cpp" />
     <ClCompile Include="practice.cpp" />
   </ItemGroup>
